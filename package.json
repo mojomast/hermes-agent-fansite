@@ -1,0 +1,9 @@
+{
+  "name": "hermes-agent-fansite",
+  "private": true,
+  "type": "module",
+  "description": "Winged Dispatch: an unofficial, independent community guide to Hermes Agent releases and use cases.",
+  "scripts": { "check": "node scripts/check.mjs" },
+  "devDependencies": { "puppeteer-core": "*" },
+  "license": "MIT"
+}
